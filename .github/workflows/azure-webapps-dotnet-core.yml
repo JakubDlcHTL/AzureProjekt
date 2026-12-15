@@ -19,6 +19,8 @@ jobs:
  
     steps:
       - uses: actions/checkout@v5
+      - name: Show repo files
+        run: find . -name "*.csproj" -o -name "*.sln"
  
       - name: Set up .NET Core
         uses: actions/setup-dotnet@v5
