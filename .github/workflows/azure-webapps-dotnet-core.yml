@@ -1,7 +1,7 @@
 name: Build and deploy ASP.Net Core app to an Azure Web App
  
 env:
-  AZURE_WEBAPP_NAME: WeatherAppApiNbsc
+  AZURE_WEBAPP_NAME: WeatherApplicationJd 
   AZURE_WEBAPP_PACKAGE_PATH: '.'      # set this to the path to your web app project, defaults to the repository root
   DOTNET_VERSION: '10.0.x'
  
